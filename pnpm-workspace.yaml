@@ -2,3 +2,6 @@ storeDir: work/pnpm-store
 cacheDir: work/pnpm-cache
 allowBuilds:
   esbuild: true
+overrides:
+  'exceljs@4.4.0>unzipper': 0.12.5
+  'exceljs@4.4.0>uuid': 11.1.1
